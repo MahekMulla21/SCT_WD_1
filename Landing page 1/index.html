@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sunny — A Yellow Landing</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav
+        class="nav"
+        id="site-nav"
+        role="navigation"
+        aria-label="Main navigation"
+      >
+        <div class="nav__inner">
+          <a class="logo" href="index.html">YeloBite</a>
+
+          <button
+            class="nav__toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+            aria-label="Toggle menu"
+          >
+            <span class="hamburger" aria-hidden="true"></span>
+          </button>
+
+          <ul class="nav__list" id="nav-menu">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="#features" class="nav__link">Features</a></li>
+            <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+            <li><a href="#pricing" class="nav__link">Pricing</a></li>
+            <li>
+              <a href="#contact" class="nav__link nav__cta">Get started</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero__inner">
+            <div class="hero__text">
+              <h1>Delicious food — delivered fast.</h1>
+              <p class="lead">
+                YeloBite connects you with top local restaurants and
+                lightning-fast delivery. Order from your favorite spots in
+                minutes.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="#pricing">Order now</a>
+                <a class="btn" href="#features">See menu</a>
+              </div>
+            </div>
+            <div class="hero__visual" aria-hidden="true">
+              <div class="meal" aria-hidden="true">
+                <span class="topping t1"></span>
+                <span class="topping t2"></span>
+                <span class="topping t3"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2>Why YeloBite?</h2>
+          <p class="muted">
+            Fast deliveries, live order tracking, and a huge selection of local
+            restaurants — all in a friendly yellow interface.
+          </p>
+          <div class="grid features-grid">
+            <article class="card">
+              <h3>Fast delivery</h3>
+              <p>
+                Get food to your door in under 30 minutes from local favorites.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Live tracking</h3>
+              <p>Follow your order in real time from kitchen to doorstep.</p>
+            </article>
+            <article class="card">
+              <h3>Huge selection</h3>
+              <p>Discover hundreds of restaurants and cuisines nearby.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section alt">
+        <div class="container">
+          <h2>What people say</h2>
+          <div class="grid testimonials-grid">
+            <blockquote class="testimonial">
+              <p>
+                "YeloBite gets food to my family faster than any other app —
+                love it!"
+              </p>
+              <cite>— S. Patel, Customer</cite>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p>
+                "Great variety and reliable delivery. Our go-to for weeknight
+                dinners."
+              </p>
+              <cite>— L. Gomez, Customer</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <h2>Plans</h2>
+          <p class="muted">
+            Pay per order or subscribe for unlimited deliveries.
+          </p>
+          <div class="grid pricing-grid">
+            <div class="card">
+              <h3>Pay-per-order</h3>
+              <p class="price">$0.99/delivery</p>
+              <p>Pay only when you order — no subscription required.</p>
+              <a class="btn btn--ghost" href="#">Order now</a>
+            </div>
+            <div class="card">
+              <h3>Unlimited</h3>
+              <p class="price">$12/mo</p>
+              <p>Unlimited deliveries from participating restaurants.</p>
+              <a class="btn btn--primary" href="#">Subscribe</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section footer-cta">
+        <div class="container">
+          <h2>Ready to get started?</h2>
+          <p class="muted">
+            Sign up and start building your yellow-first landing page today.
+          </p>
+          <a class="btn btn--primary" href="#">Create account</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> YeloBite — All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+          <a href="about.html" class="muted">About</a>
+          <a href="#" class="muted">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
